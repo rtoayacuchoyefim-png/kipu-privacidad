@@ -1,2 +1,2 @@
-# kipu-privacidad
-Política de privacidad de KIPU
+# Tiendachay-privacidad
+Política de privacidad de TIENDACHAY
